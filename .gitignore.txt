@@ -1,0 +1,12 @@
+# Логи и временные файлы
+*.log
+*.tmp
+*.cache
+/vendor/
+
+# Конфиги с паролями
+config.php
+.env
+
+# Системные папки Beget
+.beget*
